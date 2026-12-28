@@ -13,8 +13,6 @@ Hey! I'm Sejal Pandey :)
 
 💻 Full Stack + AI + Research + CyberSec
 
-🌱 Currently building: Smart tourist Response System
-
 ## Developer Stats
 
 🏆 Level: Fresher
